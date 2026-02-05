@@ -1,0 +1,67 @@
+
+    h1 {
+
+    display: flex;
+    justify-content: space-around;
+    color: white;
+     background-image: linear-gradient(to right, rgb(33, 2, 76), rgb(52, 7, 188));
+    padding: 10px 0;
+    align-items: center;
+}
+h3 {
+     display: flex;
+    justify-content: space-around;
+    color: white;
+   background-image: linear-gradient(to right, rgb(99, 147, 250), rgb(206, 195, 240));
+    padding:  0;
+    align-items: center
+
+}
+body {
+    
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-image: linear-gradient(to right,rgb(209, 221, 245),rgb(221, 221, 233));
+    font-family: 'Segoe UI', sans-serif;
+}
+button {
+            display:flex ;
+            width: 50;
+            background: linear-gradient(to right, #1e3a8a, #042c83);
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+    label {
+    font-weight: 600;
+    color: #34495e;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+input[type="date"],
+input[type="tel"],
+input[type="number"],
+input[type="email"],
+input[type="text"],
+input[type="radio"],
+select {
+    background-color: #f9f9f9; 
+    color: #4e5c66;               
+    border: 1px solid #d1d5db; 
+}
+.button1 {
+    display: flex;
+    justify-content: center; 
+    width: 100%;            
+    margin-top: 20px;
+}
